@@ -1,0 +1,6 @@
+{
+  "scripts": {
+    "test:smoke": "cypress run --spec \"cypress/e2e/smoke.cy.js\"",
+    "test:all": "cypress run"
+  }
+}
